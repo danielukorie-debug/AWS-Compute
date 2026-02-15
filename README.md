@@ -58,3 +58,35 @@ Skills Demonstrated
 •	Cluster operations
 •	Microservices deployment
 
+AWS-Security-Fundamental-Services/
+│
+├── 01-Compute-Security/
+│   │
+│   ├── Amazon-EC2/
+│   │   ├── Instance-Hardening/
+│   │   ├── Patch-Management/
+│   │   ├── Security-Groups-And-Network-Controls/
+│   │   ├── IAM-Roles-And-Access-Control/
+│   │   ├── OS-And-Host-Based-Security/
+│   │   ├── Monitoring-And-Logging/
+│   │   ├── Incident-Response/
+│   │   └── Compliance-And-Best-Practices/
+│   │
+│   ├── AWS-Lambda/
+│   │   ├── Function-Permissions-And-IAM/
+│   │   ├── Secure-Code-Practices/
+│   │   ├── Environment-Variable-Protection/
+│   │   ├── Event-Source-Security/
+│   │   ├── Monitoring-And-Logging/
+│   │   ├── Vulnerability-Management/
+│   │   └── Compliance-And-Best-Practices/
+│   │
+│   └── Amazon-ECS-EKS/
+│       ├── Container-Image-Security/
+│       ├── Cluster-Access-Control/
+│       ├── Network-Policies/
+│       ├── Secrets-Management/
+│       ├── Runtime-Security/
+│       ├── Monitoring-And-Logging/
+│       ├── Incident-Response/
+│       └── Compliance-And-Best-Practices/
